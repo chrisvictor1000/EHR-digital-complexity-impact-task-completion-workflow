@@ -1,0 +1,13 @@
+# python specific 
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+
+venv/
+env/
+
+# Notebooks specific 
+.ipynb_checkpoints
